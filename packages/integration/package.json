@@ -87,7 +87,7 @@
     "@peripherals/gesture-engine": "workspace:*",
     "@peripherals/smart-home": "workspace:*",
     "@peripherals/typescript-config": "workspace:*",
-    "@types/react": "^19.2.13",
+    "@types/react": "^19.2.14",
     "react": "^19.2.4",
     "react-native": "^0.83.1",
     "react-native-ble-manager": "^12.4.4",
