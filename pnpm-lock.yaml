@@ -91,8 +91,8 @@ importers:
         specifier: ^12.4.4
         version: 12.4.4(react-native@0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4))(react@19.2.4)
       react-native-builder-bob:
-        specifier: ^0.40.17
-        version: 0.40.17
+        specifier: ^0.40.18
+        version: 0.40.18
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -133,8 +133,8 @@ importers:
         specifier: ^0.83.1
         version: 0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4)
       react-native-builder-bob:
-        specifier: ^0.40.17
-        version: 0.40.17
+        specifier: ^0.40.18
+        version: 0.40.18
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -169,8 +169,8 @@ importers:
         specifier: ^12.4.4
         version: 12.4.4(react-native@0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4))(react@19.2.4)
       react-native-builder-bob:
-        specifier: ^0.40.17
-        version: 0.40.17
+        specifier: ^0.40.18
+        version: 0.40.18
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -197,8 +197,8 @@ importers:
         specifier: ^0.83.1
         version: 0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4)
       react-native-builder-bob:
-        specifier: ^0.40.17
-        version: 0.40.17
+        specifier: ^0.40.18
+        version: 0.40.18
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -2232,8 +2232,8 @@ packages:
     resolution: {integrity: sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==}
     engines: {node: '>=10'}
 
-  caniuse-lite@1.0.30001769:
-    resolution: {integrity: sha512-BCfFL1sHijQlBGWBMuJyhZUhzo7wer5sVj9hqekB/7xn0Ypy+pER/edCYQm4exbXj4WiySGp40P8UuTh6w1srg==}
+  caniuse-lite@1.0.30001770:
+    resolution: {integrity: sha512-x/2CLQ1jHENRbHg5PSId2sXq1CIO1CISvwWAj027ltMVG2UNgW+w9oH2+HzgEIRFembL8bUlXtfbBHR1fCg2xw==}
 
   chalk@2.4.2:
     resolution: {integrity: sha512-Mti+f9lpJNcwF4tWV8/OrTTtF1gZi+f8FqlyAdouralcFWFQWF2+NgCHShjkCb+IFBLq9buZwE1xckQU4peSuQ==}
@@ -3502,8 +3502,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lru-cache@11.2.5:
-    resolution: {integrity: sha512-vFrFJkWtJvJnD5hg+hJvVE8Lh/TcMzKnTgCWmtBipwI5yLX/iX+5UB2tfuyODF5E7k9xEzMdYgGqaSb1c0c5Yw==}
+  lru-cache@11.2.6:
+    resolution: {integrity: sha512-ESL2CrkS/2wTPfuend7Zhkzo2u0daGJ/A2VucJOgQ/C48S/zB8MMeMHSGKYpXhIjbPxfuezITkaBH1wqv00DDQ==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -3993,8 +3993,8 @@ packages:
       react: '*'
       react-native: '*'
 
-  react-native-builder-bob@0.40.17:
-    resolution: {integrity: sha512-FCVSpPxHixGdvbiKHqV5w7fwwZH0fLuY3zzUB2ie9e4eR6nu9+3QvBdcl/kdcP03yywdBBnYhtYWyLWSc0yMiA==}
+  react-native-builder-bob@0.40.18:
+    resolution: {integrity: sha512-vGd6l/iaMirnVucQlm2OJWTDQjxbYxHNmqXtDRWXMRubwotKKycx1ARj/aJYbzbCdzHBB00bGzYEhUcq4sbGog==}
     engines: {node: ^20.19.0 || ^22.12.0 || >= 23.4.0}
     hasBin: true
 
@@ -4004,8 +4004,8 @@ packages:
       react: '*'
       react-native: '*'
 
-  react-native-monorepo-config@0.3.2:
-    resolution: {integrity: sha512-Cl21GRCN/ZH3cEVtG7yY84NO2G6Bn57yEXReikOKFkFRUo6PFTAWfanEZReGqdAkhY5L/ORIml8abE1q83CZYQ==}
+  react-native-monorepo-config@0.3.3:
+    resolution: {integrity: sha512-d1kjHRVsbd/yVkFb5rYxWYiWVzCqJgUzcc499ejfc8jH6q6XYB4U+dNpX/HsxdXZLpzEhmKvgq0PsjRAIdAVeA==}
 
   react-native-safe-area-context@5.6.2:
     resolution: {integrity: sha512-4XGqMNj5qjUTYywJqpdWZ9IG8jgkS3h06sfVjfw5yZQZfWnRFXczi0GnYyFyCc2EBps/qFmoCH8fez//WumdVg==}
@@ -7517,7 +7517,7 @@ snapshots:
   browserslist@4.28.1:
     dependencies:
       baseline-browser-mapping: 2.9.19
-      caniuse-lite: 1.0.30001769
+      caniuse-lite: 1.0.30001770
       electron-to-chromium: 1.5.286
       node-releases: 2.0.27
       update-browserslist-db: 1.2.3(browserslist@4.28.1)
@@ -7547,7 +7547,7 @@ snapshots:
 
   camelcase@6.3.0: {}
 
-  caniuse-lite@1.0.30001769: {}
+  caniuse-lite@1.0.30001770: {}
 
   chalk@2.4.2:
     dependencies:
@@ -9004,7 +9004,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lru-cache@11.2.5: {}
+  lru-cache@11.2.6: {}
 
   lru-cache@5.1.1:
     dependencies:
@@ -9453,7 +9453,7 @@ snapshots:
 
   path-scurry@2.0.1:
     dependencies:
-      lru-cache: 11.2.5
+      lru-cache: 11.2.6
       minipass: 7.1.2
 
   path-type@4.0.0: {}
@@ -9589,7 +9589,7 @@ snapshots:
       react: 19.2.4
       react-native: 0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4)
 
-  react-native-builder-bob@0.40.17:
+  react-native-builder-bob@0.40.18:
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-transform-flow-strip-types': 7.27.1(@babel/core@7.29.0)
@@ -9610,7 +9610,7 @@ snapshots:
       json5: 2.2.3
       kleur: 4.1.5
       prompts: 2.4.2
-      react-native-monorepo-config: 0.3.2
+      react-native-monorepo-config: 0.3.3
       which: 2.0.2
       yargs: 17.7.2
     transitivePeerDependencies:
@@ -9621,7 +9621,7 @@ snapshots:
       react: 19.2.4
       react-native: 0.83.1(@babel/core@7.29.0)(@types/react@19.2.13)(react@19.2.4)
 
-  react-native-monorepo-config@0.3.2:
+  react-native-monorepo-config@0.3.3:
     dependencies:
       escape-string-regexp: 5.0.0
       fast-glob: 3.3.3
